@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="CourierTest" time="2.678" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="java.specification.version" value="11"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1251"/>
+    <property name="java.class.path" value="F:\Git\yandex\Project\Sprint_7\target\test-classes;F:\Git\yandex\Project\Sprint_7\target\classes;C:\Users\Алексей\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\Алексей\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\Алексей\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\Алексей\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Алексей\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Алексей\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Алексей\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Алексей\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Алексей\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Алексей\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Алексей\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\Алексей\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\Алексей\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\Алексей\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\Алексей\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\Алексей\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.1\junit-jupiter-5.13.1.jar;C:\Users\Алексей\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.1\junit-jupiter-api-5.13.1.jar;C:\Users\Алексей\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Алексей\.m2\repository\org\junit\platform\junit-platform-commons\1.13.1\junit-platform-commons-1.13.1.jar;C:\Users\Алексей\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Алексей\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.1\junit-jupiter-params-5.13.1.jar;C:\Users\Алексей\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.1\junit-jupiter-engine-5.13.1.jar;C:\Users\Алексей\.m2\repository\org\junit\platform\junit-platform-engine\1.13.1\junit-platform-engine-1.13.1.jar;C:\Users\Алексей\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Алексей\.m2\repository\io\qameta\allure\allure-junit4\2.15.0\allure-junit4-2.15.0.jar;C:\Users\Алексей\.m2\repository\io\qameta\allure\allure-java-commons\2.15.0\allure-java-commons-2.15.0.jar;C:\Users\Алексей\.m2\repository\org\slf4j\slf4j-api\1.7.30\slf4j-api-1.7.30.jar;C:\Users\Алексей\.m2\repository\io\qameta\allure\allure-model\2.15.0\allure-model-2.15.0.jar;C:\Users\Алексей\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Алексей\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Алексей\.m2\repository\io\qameta\allure\allure-rest-assured\2.15.0\allure-rest-assured-2.15.0.jar;C:\Users\Алексей\.m2\repository\io\qameta\allure\allure-attachments\2.15.0\allure-attachments-2.15.0.jar;C:\Users\Алексей\.m2\repository\org\freemarker\freemarker\2.3.31\freemarker-2.3.31.jar;C:\Users\Алексей\.m2\repository\org\aspectj\aspectjrt\1.9.21\aspectjrt-1.9.21.jar;C:\Users\Алексей\.m2\repository\org\aspectj\aspectjweaver\1.9.21\aspectjweaver-1.9.21.jar;"/>
+    <property name="java.vm.vendor" value="Amazon.com Inc."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://aws.amazon.com/corretto/"/>
+    <property name="user.timezone" value="Europe/Moscow"/>
+    <property name="java.vm.specification.version" value="11"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="RU"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Amazon Corretto\jdk11.0.27_6\bin"/>
+    <property name="sun.java.command" value="C:\Users\Алексей\AppData\Local\Temp\surefire33789296598621356\surefirebooter-20251025151923600_3.jar C:\Users\Алексей\AppData\Local\Temp\surefire33789296598621356 2025-10-25T15-19-23_461-jvmRun1 surefire-20251025151923600_1tmp surefire_0-20251025151923600_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="F:\Git\yandex\Project\Sprint_7\target\test-classes;F:\Git\yandex\Project\Sprint_7\target\classes;C:\Users\Алексей\.m2\repository\io\rest-assured\rest-assured\5.5.6\rest-assured-5.5.6.jar;C:\Users\Алексей\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\Алексей\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\Алексей\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\Алексей\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Алексей\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Алексей\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Алексей\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\Алексей\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\Алексей\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Алексей\.m2\repository\io\rest-assured\json-path\5.5.6\json-path-5.5.6.jar;C:\Users\Алексей\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\Алексей\.m2\repository\io\rest-assured\rest-assured-common\5.5.6\rest-assured-common-5.5.6.jar;C:\Users\Алексей\.m2\repository\io\rest-assured\xml-path\5.5.6\xml-path-5.5.6.jar;C:\Users\Алексей\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\Алексей\.m2\repository\org\junit\jupiter\junit-jupiter\5.13.1\junit-jupiter-5.13.1.jar;C:\Users\Алексей\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.13.1\junit-jupiter-api-5.13.1.jar;C:\Users\Алексей\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Алексей\.m2\repository\org\junit\platform\junit-platform-commons\1.13.1\junit-platform-commons-1.13.1.jar;C:\Users\Алексей\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Алексей\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.13.1\junit-jupiter-params-5.13.1.jar;C:\Users\Алексей\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.13.1\junit-jupiter-engine-5.13.1.jar;C:\Users\Алексей\.m2\repository\org\junit\platform\junit-platform-engine\1.13.1\junit-platform-engine-1.13.1.jar;C:\Users\Алексей\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Алексей\.m2\repository\io\qameta\allure\allure-junit4\2.15.0\allure-junit4-2.15.0.jar;C:\Users\Алексей\.m2\repository\io\qameta\allure\allure-java-commons\2.15.0\allure-java-commons-2.15.0.jar;C:\Users\Алексей\.m2\repository\org\slf4j\slf4j-api\1.7.30\slf4j-api-1.7.30.jar;C:\Users\Алексей\.m2\repository\io\qameta\allure\allure-model\2.15.0\allure-model-2.15.0.jar;C:\Users\Алексей\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Алексей\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Алексей\.m2\repository\io\qameta\allure\allure-rest-assured\2.15.0\allure-rest-assured-2.15.0.jar;C:\Users\Алексей\.m2\repository\io\qameta\allure\allure-attachments\2.15.0\allure-attachments-2.15.0.jar;C:\Users\Алексей\.m2\repository\org\freemarker\freemarker\2.3.31\freemarker-2.3.31.jar;C:\Users\Алексей\.m2\repository\org\aspectj\aspectjrt\1.9.21\aspectjrt-1.9.21.jar;C:\Users\Алексей\.m2\repository\org\aspectj\aspectjweaver\1.9.21\aspectjweaver-1.9.21.jar;"/>
+    <property name="allure.results.directory" value="F:\Git\yandex\Project\Sprint_7\target/allure-results"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Алексей"/>
+    <property name="user.language" value="ru"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="C:\Program Files\Amazon Corretto\jdk11.0.27_6"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="F:\Git\yandex\Project\Sprint_7"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="C:\Users\Алексей\AppData\Local\Temp\surefire33789296598621356\surefirebooter-20251025151923600_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="11.0.27+6-LTS"/>
+    <property name="user.name" value="Алексей"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1251"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Corretto-11.0.27.6.1"/>
+    <property name="localRepository" value="C:\Users\Алексей\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/corretto/corretto-11/issues/"/>
+    <property name="java.io.tmpdir" value="C:\Users\CD86~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="11.0.27"/>
+    <property name="user.dir" value="F:\Git\yandex\Project\Sprint_7"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="C:\Program Files\Amazon Corretto\jdk11.0.27_6\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;F:\Git\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;F:\Git\bin;C:\Program Files\Amazon Corretto\jdk11.0.27_6\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet;C:\Program Files\apache-maven-3.9.10\bin;C:\allure-commandline-2.15.0\allure-2.15.0\bin;C:\Program Files\Git\cmd;C:\Users\Алексей\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1.3\bin;C:\Users\Алексей\AppData\Local\Programs\Microsoft VS Code\bin;C:\allure-commandline-2.15.0\allure-2.15.0\bin;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Amazon.com Inc."/>
+    <property name="java.vm.version" value="11.0.27+6-LTS"/>
+    <property name="java.specification.maintenance.version" value="3"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="55.0"/>
+  </properties>
+  <testcase name="createCloneCourierTest" classname="CourierTest" time="0.671">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "login": "Алёшка",
+    "password": "123123",
+    "firstName": "Алёшин",
+    "id": 0,
+    "ok": false
+}
+HTTP/1.1 201 Created
+Date: Sat, 25 Oct 2025 12:19:29 GMT
+X-Powered-By: Express
+Content-Length: 11
+ETag: W/"b-Ai2R8hgEarLmHKwesT1qcY913ys"
+Access-Control-Allow-Origin: *
+X-Request-Id: 1761394769884508-17188209787540027662
+Content-Type: application/json; charset=utf-8
+Set-Cookie: _yasc=WsmisMjWxEtxtEUyqAfM4EwTgmb762Ye5B7U2ywByg7Qnrb7Nqi/gQRu6dytFtk=; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:29 GMT; secure
+
+{
+    "ok": true
+}
+Request method:	POST
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "login": "Алёшка",
+    "password": "123123",
+    "firstName": "Алёшин",
+    "id": 0,
+    "ok": false
+}
+HTTP/1.1 409 Conflict
+Content-Type: application/json; charset=utf-8
+Set-Cookie: _yasc=nQsPPKmriDvcDAAwXNMh42owy8xhgCP2oFK2ieVC9pMrY/GWluiREQeIPAW6kA==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:30 GMT; secure
+X-Request-Id: 1761394770066810-11551367888020856865
+ETag: W/"70-sLG1ZktNk+Ab3iaKUMwxkdL4FJo"
+Content-Length: 112
+Date: Sat, 25 Oct 2025 12:19:30 GMT
+Access-Control-Allow-Origin: *
+X-Powered-By: Express
+
+{
+    "code": 409,
+    "message": "Этот логин уже используется. Попробуйте другой."
+}
+HTTP/1.1 409 Conflict
+Content-Type: application/json; charset=utf-8
+Set-Cookie: _yasc=nQsPPKmriDvcDAAwXNMh42owy8xhgCP2oFK2ieVC9pMrY/GWluiREQeIPAW6kA==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:30 GMT; secure
+X-Request-Id: 1761394770066810-11551367888020856865
+ETag: W/"70-sLG1ZktNk+Ab3iaKUMwxkdL4FJo"
+Content-Length: 112
+Date: Sat, 25 Oct 2025 12:19:30 GMT
+Access-Control-Allow-Origin: *
+X-Powered-By: Express
+
+{
+    "code": 409,
+    "message": "Этот логин уже используется. Попробуйте другой."
+}
+Request method:	POST
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "login": "Алёшка",
+    "password": "123123",
+    "firstName": "Алёшин",
+    "id": 0,
+    "ok": false
+}
+HTTP/1.1 200 OK
+X-Request-Id: 1761394770220023-5788031712439562861
+Content-Type: application/json; charset=utf-8
+X-Powered-By: Express
+Content-Length: 13
+ETag: W/"d-MOfgwslUXtwZPu+sj4Z/EjKHdzg"
+Date: Sat, 25 Oct 2025 12:19:30 GMT
+Set-Cookie: _yasc=Zd8OQC4GgnHGBiJD5M/lnq/K9MG37GzCryapQgFhZywxmPKlkUuQbRgw7QHT7m0=; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:30 GMT; secure
+Access-Control-Allow-Origin: *
+
+{
+    "id": 641815
+}
+Request method:	DELETE
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier/641815
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+ETag: W/"b-Ai2R8hgEarLmHKwesT1qcY913ys"
+X-Powered-By: Express
+Set-Cookie: _yasc=875759UGyoZae+3Plqkqry4lFuJPi+vgEwUo7wW4Ik9abpbVVM66sAzWe55EqQ==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:30 GMT; secure
+X-Request-Id: 1761394770399586-8452996052836399824
+Date: Sat, 25 Oct 2025 12:19:30 GMT
+
+{
+    "ok": true
+}
+]]></system-out>
+  </testcase>
+  <testcase name="createCourierNoPassTest" classname="CourierTest" time="0.48">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "login": "Алёшка",
+    "password": "",
+    "firstName": "Алёшин",
+    "id": 0,
+    "ok": false
+}
+HTTP/1.1 400 Bad Request
+Content-Length: 114
+Set-Cookie: _yasc=cCgjEajmLK8jzpvM1y9wpI3D/xf9GY6Kbm8nsy5ze53YLeybI6bwUmKa94CK8A==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:30 GMT; secure
+Date: Sat, 25 Oct 2025 12:19:30 GMT
+Content-Type: application/json; charset=utf-8
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"72-AUDx41VLe1HSztSRMybiiyHwcKY"
+X-Request-Id: 1761394770559502-8615314873374646561
+
+{
+    "code": 400,
+    "message": "Недостаточно данных для создания учетной записи"
+}
+HTTP/1.1 400 Bad Request
+Content-Length: 114
+Set-Cookie: _yasc=cCgjEajmLK8jzpvM1y9wpI3D/xf9GY6Kbm8nsy5ze53YLeybI6bwUmKa94CK8A==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:30 GMT; secure
+Date: Sat, 25 Oct 2025 12:19:30 GMT
+Content-Type: application/json; charset=utf-8
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+ETag: W/"72-AUDx41VLe1HSztSRMybiiyHwcKY"
+X-Request-Id: 1761394770559502-8615314873374646561
+
+{
+    "code": 400,
+    "message": "Недостаточно данных для создания учетной записи"
+}
+Request method:	POST
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "login": "Алёшка",
+    "password": "123123",
+    "firstName": "Алёшин",
+    "id": 0,
+    "ok": false
+}
+HTTP/1.1 404 Not Found
+Set-Cookie: _yasc=LDhsQH2g13fYMoaQIdwWAxiwosb7Q5I118SwTsGDsI1uXpZZvlh8DftTMkhTmQ==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:30 GMT; secure
+X-Request-Id: 1761394770704993-842667329806165839
+Date: Sat, 25 Oct 2025 12:19:30 GMT
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+ETag: W/"48-SNOWaDub1LGYtleYI6ITphu8xIQ"
+Access-Control-Allow-Origin: *
+Content-Length: 72
+
+{
+    "code": 404,
+    "message": "Учетная запись не найдена"
+}
+HTTP/1.1 404 Not Found
+Set-Cookie: _yasc=LDhsQH2g13fYMoaQIdwWAxiwosb7Q5I118SwTsGDsI1uXpZZvlh8DftTMkhTmQ==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:30 GMT; secure
+X-Request-Id: 1761394770704993-842667329806165839
+Date: Sat, 25 Oct 2025 12:19:30 GMT
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+ETag: W/"48-SNOWaDub1LGYtleYI6ITphu8xIQ"
+Access-Control-Allow-Origin: *
+Content-Length: 72
+
+{
+    "code": 404,
+    "message": "Учетная запись не найдена"
+}
+Request method:	DELETE
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier/0
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 404 Not Found
+Set-Cookie: _yasc=QTHjCfKWAyJZZwG6SUF8l5XhAZxlBGGb02hNRpmxGGTIOKLyUBr0+R73s+PJ/A==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:30 GMT; secure
+X-Request-Id: 1761394770890710-6322501629505466675
+Content-Length: 64
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Date: Sat, 25 Oct 2025 12:19:30 GMT
+ETag: W/"40-tLkp/o3TzLGA5pEmOZ4MEpfo3Lo"
+X-Powered-By: Express
+
+{
+    "code": 404,
+    "message": "Курьера с таким id нет."
+}
+HTTP/1.1 404 Not Found
+Set-Cookie: _yasc=QTHjCfKWAyJZZwG6SUF8l5XhAZxlBGGb02hNRpmxGGTIOKLyUBr0+R73s+PJ/A==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:30 GMT; secure
+X-Request-Id: 1761394770890710-6322501629505466675
+Content-Length: 64
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Date: Sat, 25 Oct 2025 12:19:30 GMT
+ETag: W/"40-tLkp/o3TzLGA5pEmOZ4MEpfo3Lo"
+X-Powered-By: Express
+
+{
+    "code": 404,
+    "message": "Курьера с таким id нет."
+}
+]]></system-out>
+  </testcase>
+  <testcase name="createCourierTest" classname="CourierTest" time="0.507">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "login": "Алёшка",
+    "password": "123123",
+    "firstName": "Алёшин",
+    "id": 0,
+    "ok": false
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Origin: *
+X-Request-Id: 1761394771041281-4581311672745928878
+X-Powered-By: Express
+Date: Sat, 25 Oct 2025 12:19:31 GMT
+ETag: W/"b-Ai2R8hgEarLmHKwesT1qcY913ys"
+Set-Cookie: _yasc=v7qPf+RXqLaAC02U7w8yXgiXrVNLnIlBfdgSDw/RFAokIpXnpqvpYh5eLYDuLA==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:31 GMT; secure
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+
+{
+    "ok": true
+}
+Request method:	POST
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "login": "Алёшка",
+    "password": "123123",
+    "firstName": "Алёшин",
+    "id": 0,
+    "ok": false
+}
+HTTP/1.1 200 OK
+Content-Length: 13
+Set-Cookie: _yasc=9AdS2aOaiBbo2zy0FkbHOnopzFUu6T6p8jbnf7+Tvqm+9tt4zWY5VtqiZqLPVc0=; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:31 GMT; secure
+Access-Control-Allow-Origin: *
+Date: Sat, 25 Oct 2025 12:19:31 GMT
+Content-Type: application/json; charset=utf-8
+X-Powered-By: Express
+X-Request-Id: 1761394771221117-1032638764237426061
+ETag: W/"d-nCGMX2UwRYnZrbP5a3KLIpgHvcw"
+
+{
+    "id": 641816
+}
+Request method:	DELETE
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier/641816
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Set-Cookie: _yasc=zu1/t8N2VYrRCrELVt0Fz9VKxNrmtvUPJmoEx5xLOIvmoYcfraaqChaht4mCZxg=; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:31 GMT; secure
+ETag: W/"b-Ai2R8hgEarLmHKwesT1qcY913ys"
+Content-Type: application/json; charset=utf-8
+X-Powered-By: Express
+Content-Length: 11
+Date: Sat, 25 Oct 2025 12:19:31 GMT
+Access-Control-Allow-Origin: *
+X-Request-Id: 1761394771390700-639949661317481844
+
+{
+    "ok": true
+}
+]]></system-out>
+  </testcase>
+  <testcase name="createCourierNoLoginNoPassTest" classname="CourierTest" time="0.489">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "login": "Алёшка",
+    "password": "",
+    "firstName": "Алёшин",
+    "id": 0,
+    "ok": false
+}
+HTTP/1.1 400 Bad Request
+X-Request-Id: 1761394771584255-10139574691096812703
+Set-Cookie: _yasc=h8hbRkb8FWXi7t3H2dlhhhc6Pu2pcso94zRsTaOdTcW+2lvZ9KZbec69vgU+0rw=; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:31 GMT; secure
+Content-Type: application/json; charset=utf-8
+ETag: W/"72-AUDx41VLe1HSztSRMybiiyHwcKY"
+Content-Length: 114
+Date: Sat, 25 Oct 2025 12:19:31 GMT
+Access-Control-Allow-Origin: *
+X-Powered-By: Express
+
+{
+    "code": 400,
+    "message": "Недостаточно данных для создания учетной записи"
+}
+HTTP/1.1 400 Bad Request
+X-Request-Id: 1761394771584255-10139574691096812703
+Set-Cookie: _yasc=h8hbRkb8FWXi7t3H2dlhhhc6Pu2pcso94zRsTaOdTcW+2lvZ9KZbec69vgU+0rw=; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:31 GMT; secure
+Content-Type: application/json; charset=utf-8
+ETag: W/"72-AUDx41VLe1HSztSRMybiiyHwcKY"
+Content-Length: 114
+Date: Sat, 25 Oct 2025 12:19:31 GMT
+Access-Control-Allow-Origin: *
+X-Powered-By: Express
+
+{
+    "code": 400,
+    "message": "Недостаточно данных для создания учетной записи"
+}
+Request method:	POST
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "login": "Алёшка",
+    "password": "123123",
+    "firstName": "Алёшин",
+    "id": 0,
+    "ok": false
+}
+HTTP/1.1 404 Not Found
+Date: Sat, 25 Oct 2025 12:19:31 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 72
+Set-Cookie: _yasc=9GwlFpK80KMFfnXn724RmbEyUx4Wq8gC6ASBNcNaAJcTh7IkawELxKvbvb9v998=; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:31 GMT; secure
+Access-Control-Allow-Origin: *
+ETag: W/"48-SNOWaDub1LGYtleYI6ITphu8xIQ"
+X-Powered-By: Express
+X-Request-Id: 1761394771730661-7069846338439865387
+
+{
+    "code": 404,
+    "message": "Учетная запись не найдена"
+}
+HTTP/1.1 404 Not Found
+Date: Sat, 25 Oct 2025 12:19:31 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 72
+Set-Cookie: _yasc=9GwlFpK80KMFfnXn724RmbEyUx4Wq8gC6ASBNcNaAJcTh7IkawELxKvbvb9v998=; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:31 GMT; secure
+Access-Control-Allow-Origin: *
+ETag: W/"48-SNOWaDub1LGYtleYI6ITphu8xIQ"
+X-Powered-By: Express
+X-Request-Id: 1761394771730661-7069846338439865387
+
+{
+    "code": 404,
+    "message": "Учетная запись не найдена"
+}
+Request method:	DELETE
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier/0
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 404 Not Found
+Date: Sat, 25 Oct 2025 12:19:31 GMT
+X-Powered-By: Express
+Set-Cookie: _yasc=+u1XmEhHgucE6OgJZeCpt5ns4hK7YGtRO7/KyJTPHO52rNFXkgh2OUDgdEJCvw==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:31 GMT; secure
+Content-Length: 64
+Access-Control-Allow-Origin: *
+X-Request-Id: 1761394771874659-11673368062938934469
+Content-Type: application/json; charset=utf-8
+ETag: W/"40-tLkp/o3TzLGA5pEmOZ4MEpfo3Lo"
+
+{
+    "code": 404,
+    "message": "Курьера с таким id нет."
+}
+HTTP/1.1 404 Not Found
+Date: Sat, 25 Oct 2025 12:19:31 GMT
+X-Powered-By: Express
+Set-Cookie: _yasc=+u1XmEhHgucE6OgJZeCpt5ns4hK7YGtRO7/KyJTPHO52rNFXkgh2OUDgdEJCvw==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:31 GMT; secure
+Content-Length: 64
+Access-Control-Allow-Origin: *
+X-Request-Id: 1761394771874659-11673368062938934469
+Content-Type: application/json; charset=utf-8
+ETag: W/"40-tLkp/o3TzLGA5pEmOZ4MEpfo3Lo"
+
+{
+    "code": 404,
+    "message": "Курьера с таким id нет."
+}
+]]></system-out>
+  </testcase>
+  <testcase name="createCourierNoLoginTest" classname="CourierTest" time="0.525">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "login": "",
+    "password": "123123",
+    "firstName": "Алёшин",
+    "id": 0,
+    "ok": false
+}
+HTTP/1.1 400 Bad Request
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Date: Sat, 25 Oct 2025 12:19:32 GMT
+ETag: W/"72-AUDx41VLe1HSztSRMybiiyHwcKY"
+Access-Control-Allow-Origin: *
+Content-Length: 114
+X-Request-Id: 1761394772054755-1843090073629916738
+Set-Cookie: _yasc=TzVSWTlkhExL/VTeXcR2nHpl0FVVTtI1aHB/Icjf4tZ6dFNkWqFylvm+uSiqyb8=; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:32 GMT; secure
+
+{
+    "code": 400,
+    "message": "Недостаточно данных для создания учетной записи"
+}
+HTTP/1.1 400 Bad Request
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Date: Sat, 25 Oct 2025 12:19:32 GMT
+ETag: W/"72-AUDx41VLe1HSztSRMybiiyHwcKY"
+Access-Control-Allow-Origin: *
+Content-Length: 114
+X-Request-Id: 1761394772054755-1843090073629916738
+Set-Cookie: _yasc=TzVSWTlkhExL/VTeXcR2nHpl0FVVTtI1aHB/Icjf4tZ6dFNkWqFylvm+uSiqyb8=; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:32 GMT; secure
+
+{
+    "code": 400,
+    "message": "Недостаточно данных для создания учетной записи"
+}
+Request method:	POST
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "login": "Алёшка",
+    "password": "123123",
+    "firstName": "Алёшин",
+    "id": 0,
+    "ok": false
+}
+HTTP/1.1 404 Not Found
+Set-Cookie: _yasc=gSMgUHxRh0LIuDIlK3UT5Aiph7tChkvAX69UmV1C2Ugo6jKJGtrO66dmyjbUbw==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:32 GMT; secure
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 72
+Date: Sat, 25 Oct 2025 12:19:32 GMT
+X-Powered-By: Express
+ETag: W/"48-SNOWaDub1LGYtleYI6ITphu8xIQ"
+X-Request-Id: 1761394772235815-11638307273400238753
+
+{
+    "code": 404,
+    "message": "Учетная запись не найдена"
+}
+HTTP/1.1 404 Not Found
+Set-Cookie: _yasc=gSMgUHxRh0LIuDIlK3UT5Aiph7tChkvAX69UmV1C2Ugo6jKJGtrO66dmyjbUbw==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:32 GMT; secure
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 72
+Date: Sat, 25 Oct 2025 12:19:32 GMT
+X-Powered-By: Express
+ETag: W/"48-SNOWaDub1LGYtleYI6ITphu8xIQ"
+X-Request-Id: 1761394772235815-11638307273400238753
+
+{
+    "code": 404,
+    "message": "Учетная запись не найдена"
+}
+Request method:	DELETE
+Request URI:	https://qa-scooter.praktikum-services.ru/api/v1/courier/0
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 404 Not Found
+Content-Length: 64
+Access-Control-Allow-Origin: *
+X-Request-Id: 1761394772414234-11430251103007919788
+Date: Sat, 25 Oct 2025 12:19:32 GMT
+Set-Cookie: _yasc=Mj7SlCMUZ4+sBlgum6cwp5Dd5eZCXmz/nw2mIZ5GdyStrwobZ0jQ0zv4vw51Ag==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:32 GMT; secure
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+ETag: W/"40-tLkp/o3TzLGA5pEmOZ4MEpfo3Lo"
+
+{
+    "code": 404,
+    "message": "Курьера с таким id нет."
+}
+HTTP/1.1 404 Not Found
+Content-Length: 64
+Access-Control-Allow-Origin: *
+X-Request-Id: 1761394772414234-11430251103007919788
+Date: Sat, 25 Oct 2025 12:19:32 GMT
+Set-Cookie: _yasc=Mj7SlCMUZ4+sBlgum6cwp5Dd5eZCXmz/nw2mIZ5GdyStrwobZ0jQ0zv4vw51Ag==; domain=.praktikum-services.ru; path=/; expires=Tue, 23 Oct 2035 12:19:32 GMT; secure
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+ETag: W/"40-tLkp/o3TzLGA5pEmOZ4MEpfo3Lo"
+
+{
+    "code": 404,
+    "message": "Курьера с таким id нет."
+}
+]]></system-out>
+  </testcase>
+</testsuite>
