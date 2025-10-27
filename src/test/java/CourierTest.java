@@ -1,10 +1,10 @@
 import io.qameta.allure.Description;
-import io.qameta.allure.Step;
+import io.restassured.response.Response;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.hamcrest.Matchers.equalTo;
 
 public class CourierTest {
 
@@ -15,61 +15,52 @@ public class CourierTest {
     @Test
     @DisplayName("Создание курьера все поля")
     @Description("Создаем 1 курьера, проверяем ответ")
-    @Step("Создание курьера, возвращает ok: true ")
     public void createCourierTest(){
         Courier testCourier = new Courier("Алёшка", "123123", "Алёшин");
         CourierApi courierApi = new CourierApi();
-        Courier courier = courierApi.createCourier(testCourier);
-        assertEquals(true, courier.isOk());
+        Response response = courierApi.createCourierResponse(testCourier);
+        response.then().assertThat().statusCode(201).and().body("ok", equalTo(true));
     }
 
     @Test
     @DisplayName("Создание 2-x одинаковых курьеров")
     @Description("Создаем 2-x одинаковых курьеров, проверяем ответ")
-    @Step("Невозможность 2-х идентичных курьеров")
     public void createCloneCourierTest() {
         Courier testCourier = new Courier("Алёшка", "123123", "Алёшин");
         CourierApi courierApi = new CourierApi();
-        Courier courier = courierApi.createCourier(testCourier);
-        Courier courier2 = courierApi.createCourier(testCourier);
-        assertEquals("Этот логин уже используется. Попробуйте другой.", courier2.getMessage());
-
+        Response response = courierApi.createCourierResponse(testCourier);
+        Response response2 = courierApi.createCourierResponse(testCourier);
+        response2.then().assertThat().statusCode(409).and().body("message", equalTo("Этот логин уже используется. Попробуйте другой."));
     }
 
     @Test
     @DisplayName("Создание курьера без логина")
     @Description("В Body login null")
-    @Step("Ошибка недостаточно данных")
     public void createCourierNoLoginTest() {
         Courier testCourier = new Courier("", "123123", "Алёшин");
         CourierApi courierApi = new CourierApi();
-        Courier courier = courierApi.createCourier(testCourier);
-        assertEquals("Недостаточно данных для создания учетной записи", courier.getMessage());
-
+        Response response = courierApi.createCourierResponse(testCourier);
+        response.then().assertThat().statusCode(400).and().body("message", equalTo("Недостаточно данных для создания учетной записи"));
     }
 
     @Test
     @DisplayName("Создание курьера без password")
     @Description("В Body password null")
-    @Step("Ошибка недостаточно данных")
     public void createCourierNoPassTest() {
         Courier testCourier = new Courier("Алёшка", "", "Алёшин");
         CourierApi courierApi = new CourierApi();
-        Courier courier = courierApi.createCourier(testCourier);
-        assertEquals("Недостаточно данных для создания учетной записи", courier.getMessage());
-
+        Response response = courierApi.createCourierResponse(testCourier);
+        response.then().assertThat().statusCode(400).and().body("message", equalTo("Недостаточно данных для создания учетной записи"));
     }
 
     @Test
     @DisplayName("Создание курьера без login password")
     @Description("В Body password and login null")
-    @Step("Ошибка недостаточно данных")
     public void createCourierNoLoginNoPassTest() {
         Courier testCourier = new Courier("Алёшка", "", "Алёшин");
         CourierApi courierApi = new CourierApi();
-        Courier courier = courierApi.createCourier(testCourier);
-        assertEquals("Недостаточно данных для создания учетной записи", courier.getMessage());
-
+        Response response = courierApi.createCourierResponse(testCourier);
+        response.then().assertThat().statusCode(400).and().body("message", equalTo("Недостаточно данных для создания учетной записи"));
     }
 
     @AfterEach
